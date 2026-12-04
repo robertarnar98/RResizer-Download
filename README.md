@@ -4,7 +4,7 @@ Resize and convert photos and videos on your Mac: JPEG, HEIC, PNG, TIFF, WebP, G
 
 ## Watch the 1-minute tour
 
-https://github.com/user-attachments/assets/8d9d9711-b7ae-446f-91fa-1bda1a072e56
+https://github.com/user-attachments/assets/5b8d33f7-a0d7-4ee1-8ba5-9b35bd03f629
 
 ## Download
 
